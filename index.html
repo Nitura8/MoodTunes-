@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodTunes 🎵</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MoodTunes 🎵</h1>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+    <main>
+        <h2>What's your mood today?</h2>
+        <div class="mood-buttons">
+            <button class="mood" data-mood="Happy">😊 Happy</button>
+            <button class="mood" data-mood="Sad">😢 Sad</button>
+            <button class="mood" data-mood="Energetic">⚡ Energetic</button>
+            <button class="mood" data-mood="Relaxed">🌿 Relaxed</button>
+        </div>
+
+        <section id="playlist">
+            <h3>Playlist Recommendation</h3>
+            <ul id="songs"></ul>
+        </section>
+
+        <section id="history">
+            <h3>Your Mood History</h3>
+            <ul id="moodHistory"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
